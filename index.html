@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tarea 2 - Box Model, Propiedades y Flexbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Tarea 2 - CSS3</h1>
+
+    
+    <!-- Parte 1: Box Model -->
+   
+    <h2>Parte 1 - Modelo de Caja (Box Model)</h2>
+
+    <h3>Elemento de bloque</h3>
+    <div class="caja bloque">
+        Soy un DIV (elemento de bloque). Ocupo todo el ancho disponible.
+    </div>
+
+    <h3>Elemento en línea</h3>
+    <p>
+        Este es un párrafo con un 
+        <span class="caja inline">SPAN en línea</span>
+        que solo ocupa el espacio necesario.
+    </p>
+
+    <!-- Parte 2: Propiedades de Estilo -->
+    <h2>Parte 2 - Propiedades de Estilo y Posicionamiento</h2>
+
+    <h3>Position</h3>
+    <div class="caja pos-static">Static</div>
+    <div class="caja pos-relative">Relative</div>
+    <div class="caja pos-absolute">Absolute</div>
+    <div class="caja pos-fixed">Fixed</div>
+
+    <h3>Float y Clear</h3>
+    <img src="https://via.placeholder.com/100" class="img-izq" alt="Izquierda">
+    <img src="https://via.placeholder.com/100" class="img-der" alt="Derecha">
+    <p class="texto">Este párrafo usa <code>clear: both</code> para no chocar con las imágenes.</p>
+
+    <h3>Display</h3>
+    <div class="bloque-display">Soy block</div>
+    <span class="en-linea">Soy inline</span>
+    <div class="inline-block">Soy inline-block</div>
+    <div class="oculto">No me ves (display:none)</div>
+
+    <h3>Overflow</h3>
+    <div class="contenedor">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+        Mauris ultricies nisi sed convallis tincidunt. 
+        Proin accumsan nisl sed nunc malesuada, nec tempor metus finibus.
+    </div>
+
+    <h3>Visibility</h3>
+    <p class="visible">Yo soy visible</p>
+    <p class="no-visible">No me ves, pero ocupo espacio (visibility: hidden)</p>
+
+    <h3>Z-Index</h3>
+    <div class="caja cajaA">Caja A</div>
+    <div class="caja cajaB">Caja B encima</div>
+
+    <!-- Parte 3: Flexbox -->
+    <h2>Parte 3 - Flexbox en CSS3</h2>
+
+    <h3>Flex Container básico</h3>
+    <div class="flex-container">
+        <div class="flex-item">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+    </div>
+
+    <h3>Flex Wrap</h3>
+    <div class="flex-container wrap">
+        <div class="flex-item">A</div>
+        <div class="flex-item">B</div>
+        <div class="flex-item">C</div>
+        <div class="flex-item">D</div>
+        <div class="flex-item">E</div>
+    </div>
+
+    <h3>Justify Content</h3>
+    <div class="flex-container justify">
+        <div class="flex-item">X</div>
+        <div class="flex-item">Y</div>
+        <div class="flex-item">Z</div>
+    </div>
+
+    <h3>Align Items</h3>
+    <div class="flex-container align">
+        <div class="flex-item alto">1</div>
+        <div class="flex-item">2</div>
+        <div class="flex-item">3</div>
+    </div>
+
+    <h3>Order y Flex Grow</h3>
+    <div class="flex-container">
+        <div class="flex-item grow">1</div>
+        <div class="flex-item" style="order:3;">2 (orden 3)</div>
+        <div class="flex-item" style="order:2;">3 (orden 2)</div>
+    </div>
+</body>
+</html>
+

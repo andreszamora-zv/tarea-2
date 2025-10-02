@@ -1,0 +1,194 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* ======================= */
+/* Parte 1 - Box Model */
+/* ======================= */
+.caja {
+    background-color: #cce5ff;
+    border: 3px solid #004085;
+    padding: 15px;
+    margin: 10px;
+}
+
+.bloque {
+    display: block;
+}
+
+.inline {
+    display: inline;
+}
+
+/* ======================= */
+/* Parte 2 - Propiedades */
+/* ======================= */
+
+/* Position */
+.pos-static {
+    position: static;
+}
+
+.pos-relative {
+    position: relative;
+    top: 10px;
+    left: 10px;
+    background: #ffc107;
+}
+
+.pos-absolute {
+    position: absolute;
+    top: 300px;
+    left: 200px;
+    background: #28a745;
+    color: white;
+}
+
+.pos-fixed {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background: #dc3545;
+    color: white;
+}
+
+/* Float y Clear */
+.img-izq {
+    float: left;
+    margin: 10px;
+}
+
+.img-der {
+    float: right;
+    margin: 10px;
+}
+
+.texto {
+    clear: both;
+    background: #ffeeba;
+    padding: 5px;
+}
+
+/* Display */
+.bloque-display {
+    display: block;
+    background: #17a2b8;
+    color: white;
+    margin: 5px 0;
+}
+
+.en-linea {
+    display: inline;
+    background: #6f42c1;
+    color: white;
+    padding: 5px;
+}
+
+.inline-block {
+    display: inline-block;
+    background: #20c997;
+    color: white;
+    width: 100px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    margin: 5px;
+}
+
+.oculto {
+    display: none;
+}
+
+/* Overflow */
+.contenedor {
+    width: 200px;
+    height: 100px;
+    border: 2px solid black;
+    overflow: auto;
+    background: #f8d7da;
+    padding: 5px;
+}
+
+/* Visibility */
+.visible {
+    visibility: visible;
+    background: #d4edda;
+    padding: 5px;
+}
+
+.no-visible {
+    visibility: hidden;
+    background: #f5c6cb;
+    padding: 5px;
+}
+
+/* Z-Index */
+.cajaA {
+    position: absolute;
+    top: 550px;
+    left: 50px;
+    background: #007bff;
+    color: white;
+    z-index: 1;
+}
+
+.cajaB {
+    position: absolute;
+    top: 570px;
+    left: 70px;
+    background: #fd7e14;
+    color: white;
+    z-index: 2;
+}
+
+/* ======================= */
+/* Parte 3 - Flexbox */
+/* ======================= */
+.flex-container {
+    display: flex;
+    border: 2px solid #333;
+    margin: 10px 0;
+    padding: 10px;
+    background: #f1f1f1;
+}
+
+.flex-item {
+    background: #17a2b8;
+    color: white;
+    margin: 5px;
+    padding: 20px;
+    text-align: center;
+    flex: 0 0 60px;
+}
+
+/* wrap */
+.wrap {
+    flex-wrap: wrap;
+}
+
+/* justify-content */
+.justify {
+    justify-content: space-between;
+}
+
+/* align-items */
+.align {
+    height: 150px;
+    align-items: flex-end;
+}
+
+.alto {
+    height: 100px;
+}
+
+/* flex-grow */
+.grow {
+    flex-grow: 2;
+}
